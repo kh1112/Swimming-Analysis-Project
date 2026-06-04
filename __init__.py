@@ -1,0 +1,1 @@
+"""Swimming analytics package."""
