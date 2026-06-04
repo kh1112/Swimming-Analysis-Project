@@ -1,6 +1,6 @@
 # Swimming Analytics Project
 
-This project is a starter scaffold for building a swimming analytics tool using Python and SQL.
+This project is a scaffold for building a swimming analytics tool using Python and SQL.
 It shows how to ingest data from APIs, store it in a database, analyze swimmer performance, predict improvement, and rate swims.
 
 ## What you will learn
